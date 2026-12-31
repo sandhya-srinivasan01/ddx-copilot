@@ -1,0 +1,20 @@
+# Secrets & local env
+.env
+.env.*
+!.env.example
+
+# Backups & artifacts
+*.bak
+*.pre_enrich.bak
+runs/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Large local datasets (adjust if you want small samples committed)
+data/orphanet/*.jsonl
+data/case_reports/*.jsonl
+data/general_reference/*.jsonl
+data/eval/*.jsonl
