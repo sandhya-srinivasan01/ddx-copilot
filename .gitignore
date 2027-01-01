@@ -13,7 +13,7 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 
-# Large local datasets (adjust if you want small samples committed)
+# Large local datasets 
 data/orphanet/*.jsonl
 data/case_reports/*.jsonl
 data/general_reference/*.jsonl
